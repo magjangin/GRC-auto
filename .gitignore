@@ -1,0 +1,8 @@
+.vs/
+**/bin/
+**/obj/
+*.user
+*.suo
+
+# Local game dependency copied by build_mod.bat when needed.
+GRC auto/lib/MelonLoader.dll
