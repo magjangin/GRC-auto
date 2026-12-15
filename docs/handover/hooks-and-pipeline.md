@@ -1,0 +1,21 @@
+# 핵심 훅 시그니처와 주입 파이프라인
+
+- **Melon 특성:**
+  - `"INTI CREATES", "GUNVOLT RECORDS Cychronicle"`
+  - `typeof(GRC_auto.AutoPlay.AutoPlayMod), "GRC AutoPlay", "0.1.0", "GRC-auto"`
+- **Harmony 대상(소스에서 수집):**
+  - `Manual: AutoPlayHooknameof(SetIsAutoPlayBool_Prefix), BindingFlags.NonPublic | BindingFlags.Static)`
+  - `Manual: AutoPlayHooknameof(SetIsAutoPlayNoArgs_Prefix), BindingFlags.NonPublic | BindingFlags.Static)`
+  - `Manual: AutoPlayRecordBlockHooknameof(RequestSave_Prefix), BindingFlags.NonPublic | BindingFlags.Static)`
+  - `Manual: AutoPlayRecordBlockHooknameof(ResultAnim_Prefix), BindingFlags.NonPublic | BindingFlags.Static)`
+  - `Manual: AutoPlayRecordBlockHooknameof(ResultInitialize_Postfix), BindingFlags.NonPublic | BindingFlags.Static)`
+  - `Manual: AutoPlayRecordBlockHooknameof(ResultInitialize_Prefix), BindingFlags.NonPublic | BindingFlags.Static)`
+- **주요 소스 파일(큰 순):**
+  - `GRC auto\AutoPlay\AutoPlayMod.cs`
+  - `GRC auto\AutoPlay\AutoPlayRecordBlockHook.cs`
+  - `GRC auto\AutoPlay\AutoPlayHook.cs`
+  - `GRC auto\AutoPlay\AutoPlayRuntime.cs`
+  - `GRC auto\AutoPlay\UnityReflection.cs`
+  - `GRC auto\AutoPlay\AutoPlayController.cs`
+  - `GRC auto\Properties\AssemblyInfo.cs`
+  - `GRC auto\Class1.cs`
