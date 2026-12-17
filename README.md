@@ -1,3 +1,5 @@
+[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [简体中文](README.zh-CN.md)
+
 # GRC AutoPlay
 
 GUNVOLT RECORDS Cychronicle용 MelonLoader 모드입니다.
