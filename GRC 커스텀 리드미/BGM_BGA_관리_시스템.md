@@ -1,3 +1,5 @@
+[한국어](../GRC%20커스텀%20리드미/BGM_BGA_관리_시스템.md) · [English](../GRC%20커스텀%20리드미-en/BGM_BGA_관리_시스템.md) · [日本語](../GRC%20커스텀%20리드미-ja/BGM_BGA_관리_시스템.md) · [简体中文](../GRC%20커스텀%20리드미-zh-CN/BGM_BGA_관리_시스템.md)
+
 # BGM/BGA 관리 시스템
 
 이 문서는 GUNVOLT RECORDS Cychronicle 게임의 BGM/BGA 관리 시스템을 설명합니다.

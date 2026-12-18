@@ -118,5 +118,5 @@ SceneNameKeywordsCsv = FairyMode,PlayMovie,Play
 
 ## 参考文档
 
-- `GRC 판정 조작모드/`（判定操作模组文档）：AutoPlay 结果拦截相关的分析文档
-- `GRC 커스텀 리드미/`（自定义 README 文档）：另外的自制谱面/BMS 分析文档
+- [`GRC 판정 조작모드-zh-CN/`](GRC%20판정%20조작모드-zh-CN/ANALYSIS.md)（判定操作模组文档）：AutoPlay 结果拦截相关的分析文档
+- [`GRC 커스텀 리드미-zh-CN/`](GRC%20커스텀%20리드미-zh-CN/README.md)（自定义 README 文档）：另外的自制谱面/BMS 分析文档
