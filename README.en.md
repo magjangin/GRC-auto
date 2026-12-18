@@ -118,5 +118,5 @@ Default keys:
 
 ## Reference documentation
 
-- `GRC 판정 조작모드/` (judgment manipulation mod docs): analysis documents on AutoPlay result blocking
-- `GRC 커스텀 리드미/` (custom README docs): separate custom chart/BMS analysis documents
+- [`GRC 판정 조작모드-en/`](GRC%20판정%20조작모드-en/ANALYSIS.md) (judgment manipulation mod docs): analysis documents on AutoPlay result blocking
+- [`GRC 커스텀 리드미-en/`](GRC%20커스텀%20리드미-en/README.md) (custom README docs): separate custom chart/BMS analysis documents

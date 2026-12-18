@@ -118,5 +118,5 @@ SceneNameKeywordsCsv = FairyMode,PlayMovie,Play
 
 ## 参考ドキュメント
 
-- `GRC 판정 조작모드/`（判定操作 MOD のドキュメント）：AutoPlay の結果ブロックに関する分析ドキュメント
-- `GRC 커스텀 리드미/`（カスタム README ドキュメント）：別途のカスタム譜面／BMS 分析ドキュメント
+- [`GRC 판정 조작모드-ja/`](GRC%20판정%20조작모드-ja/ANALYSIS.md)（判定操作 MOD のドキュメント）：AutoPlay の結果ブロックに関する分析ドキュメント
+- [`GRC 커스텀 리드미-ja/`](GRC%20커스텀%20리드미-ja/README.md)（カスタム README ドキュメント）：別途のカスタム譜面／BMS 分析ドキュメント

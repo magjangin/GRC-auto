@@ -116,5 +116,5 @@ SceneNameKeywordsCsv = FairyMode,PlayMovie,Play
 
 ## 참고 문서
 
-- `GRC 판정 조작모드/`: AutoPlay 결과 차단 관련 분석 문서
-- `GRC 커스텀 리드미/`: 별도 커스텀 차트/BMS 분석 문서
+- [`GRC 판정 조작모드/`](GRC%20판정%20조작모드/ANALYSIS.md): AutoPlay 결과 차단 관련 분석 문서
+- [`GRC 커스텀 리드미/`](GRC%20커스텀%20리드미/README.md): 별도 커스텀 차트/BMS 분석 문서
